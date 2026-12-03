@@ -26,4 +26,4 @@ Multi-channel sales data integration, cleaning, and exploratory analysis across 
 ```text
 global-sales-performance-analysis/
 ├── README.md                         # Project overview, methodology, findings & recommendations
-└── global_sales_performance.ipynb    # Multi-table merging, feature engineering & Plotly/Seaborn visualizations
+└── global_sales_performance_.ipynb    # Multi-table merging, feature engineering & Plotly/Seaborn visualizations
